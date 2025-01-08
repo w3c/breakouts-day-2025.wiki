@@ -38,7 +38,7 @@ Dear Chairs, (ADJUST AS NEEDED)
 
 This is a call for breakout session proposals for W3C Breakouts Day 2025,
 which will take place 26 March 2025 (UTC). As a reminder, we organized
-the inaugural breakouts day last year:
+the inaugural breakouts day last year:<br/>
   https://www.w3.org/2024/03/breakouts-day-2024/
 
 No registration for the event is required. Anyone with a W3C account may participate, including non-Members. W3C Members may invite guests (with W3C accounts) to participate.
