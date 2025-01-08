@@ -75,7 +75,7 @@ Alexandra Lacourba
 
 ## Reminder of Call for Breakouts Day Session Proposals
 **Date**: 12 February 2025<br/>
-**Subject**: Reminder of Call for W3C Breakouts Day 2025 Session Proposals (before 29 February)<br/>
+**Subject**: Reminder of Call for W3C Breakouts Day 2025 Session Proposals (before 12 March)<br/>
 
 Alex will send copies to
 * w3c-ac-members, chairs@w3.org, w3t, AB, TAG,
