@@ -2,7 +2,7 @@
 
 * 22 January 2025
   * [Call for Breakouts Day Session Proposals](#call-for-breakouts-day-session-proposals)
-* 12 February
+* 8 February
   * [Reminder of Call for Breakouts Day Session Proposals](#reminder-of-call-for-breakouts-day-session-proposals)
 * 5 March
   * [Second Reminder of Call for Breakouts Day Session Proposals](#second-reminder-of-call-for-breakouts-day-session-proposals)
@@ -74,7 +74,7 @@ With kind regards,<br/>
 Alexandra Lacourba
 
 ## Reminder of Call for Breakouts Day Session Proposals
-**Date**: 12 February 2025<br/>
+**Date**: 8 February 2025<br/>
 **Subject**: Reminder of Call for W3C Breakouts Day 2025 Session Proposals (before 12 March)<br/>
 
 Alex will send copies to
