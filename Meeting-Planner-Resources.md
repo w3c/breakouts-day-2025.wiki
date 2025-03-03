@@ -120,7 +120,7 @@ Dear Chairs / Advisory Committee Representative
 
 W3C Breakouts Day 2025 is just 3 weeks away! If you plan to propose a breakout session (for 26 March), please do so before 12 March.
 
-We have already received N proposals:<br/>
+We have received 2 proposals so there is plenty of room for more:<br/>
   https://github.com/w3c/breakouts-day-2025/issues
 
 If any of those sessions are of particular interest to you, we encourage you to express support through GitHub emojis.
