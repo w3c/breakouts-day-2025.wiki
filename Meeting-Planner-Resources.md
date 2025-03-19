@@ -178,7 +178,7 @@ With kind regards,<br/>
 Ian and François
 
 ## Stable schedule available
-**Date**: 21 March 2025<br/>
+**Date**: 20 March 2025<br/>
 **Subject**: Stable schedule for W3C Breakouts Day sessions on 26 March<br/>
 
 Alex will send copies to
@@ -188,7 +188,7 @@ Alex will send copies to
 
 Dear Chairs / Advisory Committee Representative
 
-IMPORTANT: Breakouts day sessions are scheduled on 26 March from 13:00-15:00 UTC and 21:00-23:00 UTC. Please note carefully the impact of Daylight Saving Time on your schedule, especially in North America.
+IMPORTANT: Breakouts day sessions are scheduled on 26 March from 13:00-15:00 UTC and 21:00-23:00 UTC. Please note carefully the impact of Daylight Saving Time on your schedule.
 
 We're pleased to announce a stable schedule for W3C Breakouts Day 2025, available in multiple formats:
 
@@ -197,6 +197,8 @@ We're pleased to announce a stable schedule for W3C Breakouts Day 2025, availabl
 
 For session details (including room name and zoom information), please subscribe to the W3C Breakouts Day 2025 calendar, which we will update in case of any changes:<br/>
   https://www.w3.org/calendar/breakouts-day-2025/
+
+Note: The zoom links are not yet available from the calendar but will added soon. 
 
 Please do not share zoom links on social media (to avoid unwanted disruptions).
 
