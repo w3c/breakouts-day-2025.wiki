@@ -11,8 +11,9 @@
 * 14 March
   * Announce [Draft schedule available](#draft-schedule-available) to session proponents and to Team.
 * 21 March
-  * Set up Zoom rooms and add to repo.
+  * Flip calendar events to confirmed.
   * Announce [Stable schedule available](#stable-schedule-available)
+  * Set up Zoom rooms and add to repo (then push to calendar)
   * Reach out to Team to ask them to sign up for sessions.
 * 25 March
   * Announce [Reminder about key session actions](#reminder-about-key-session-actions)
