@@ -11,7 +11,8 @@
 * 14 March
   * Announce [Draft schedule available](#draft-schedule-available) to session proponents and to Team.
 * 21 March
-  * Flip calendar events to confirmed.
+  * Flip calendar events to confirmed. 
+  * Remove "Draft" from draft schedule and make any other relevant changes (e.g., no more links to propose a session).
   * Announce [Stable schedule available](#stable-schedule-available)
   * Set up Zoom rooms and add to repo (then push to calendar)
   * Reach out to Team to ask them to sign up for sessions.
