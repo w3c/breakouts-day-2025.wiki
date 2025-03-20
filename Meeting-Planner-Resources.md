@@ -178,7 +178,7 @@ With kind regards,<br/>
 Ian and François
 
 ## Stable schedule available
-**Date**: 20 March 2025<br/>
+**Date**: 21 March 2025<br/>
 **Subject**: Stable schedule for W3C Breakouts Day sessions on 26 March<br/>
 
 Alex will send copies to
