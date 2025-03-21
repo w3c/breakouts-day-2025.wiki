@@ -200,8 +200,6 @@ IMPORTANT: Breakouts day sessions are scheduled on 26 March from 13:00-15:00 UTC
 For session details (including room name and zoom information), please subscribe to the W3C Breakouts Day 2025 calendar, which we will update in case of any changes:<br/>
   https://www.w3.org/calendar/breakouts-day-2025/
 
-Note: The zoom links are not yet available from the calendar but will added soon. 
-
 Please do not share zoom links on social media (to avoid unwanted disruptions).
 
 With kind regards,<br/>
