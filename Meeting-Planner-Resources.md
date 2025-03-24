@@ -16,7 +16,7 @@
   * Announce [Stable schedule available](#stable-schedule-available)
   * Set up Zoom rooms and add to repo (then push to calendar)
   * [Reach out to Team](https://lists.w3.org/Archives/Team/w3t/2025Mar/0056.html) to ask them to sign up for sessions.
-* 25 March
+* 24 March
   * Announce [Reminder about key Breakouts Day session actions](#reminder-about-key-breakouts-day-session-actions)
 * 26 March: W3C Breakouts Day
   * Any last-minute changes
@@ -207,7 +207,7 @@ Alexandra Lacourba
 
 ## Reminder about Key Breakouts Day Session Actions
 **From**: Ian<br/>
-**Date**: 25 March 2025<br/>
+**Date**: 24 March 2025<br/>
 **Subject**: Important W3C Breakouts Day Actions<br/>
 **Bcc**: Session Chairs (Emails available via breakout repo tool)
 
