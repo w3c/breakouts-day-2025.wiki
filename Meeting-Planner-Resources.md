@@ -17,7 +17,7 @@
   * Set up Zoom rooms and add to repo (then push to calendar)
   * [Reach out to Team](https://lists.w3.org/Archives/Team/w3t/2025Mar/0056.html) to ask them to sign up for sessions.
 * 25 March
-  * Announce [Reminder about key session actions](#reminder-about-key-session-actions)
+  * Announce [Reminder about key Breakouts Day session actions](#reminder-about-key-breakouts-day-session-actions)
 * 26 March: W3C Breakouts Day
   * Any last-minute changes
   * Join and watch #breakouts-day-help
