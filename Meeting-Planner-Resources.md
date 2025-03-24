@@ -232,7 +232,7 @@ https://www.w3.org/2001/12/zakim-irc-bot.html
 During your session, please:
 
 * Find scribe(s). 
-* Remind people of policies: code of conduct, antitrust guidance, and recording (if applicable).
+* Remind people of policies: code of conduct, antitrust guidance, and recording (when you want to make a recording).
 * Endeavor to keep the session to 50 minutes.
 * Before you adjourn, tell people where the conversation will continue.
 
