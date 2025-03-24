@@ -235,6 +235,7 @@ During your session, please:
 * Remind people of policies: code of conduct, antitrust guidance, and recording (when you want to make a recording).
 * Endeavor to keep the session to 50 minutes.
 * Before you adjourn, tell people where the conversation will continue.
+* If you are using IRC bots, save the minutes ("rrsagent, make minutes) and end the meeting ("Zakim, end meeting”).
 
 For more guidance on running your session (including participation policies), see:<br/>
 https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
