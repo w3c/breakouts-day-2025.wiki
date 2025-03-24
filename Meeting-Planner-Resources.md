@@ -244,9 +244,6 @@ As a reminder, if you plan to record the session, it is a goal that only present
 
 In addition, if you plan to record part of the session, you will need a Zoom host key to do so. Please reach out to either of us directly for the key. 
 
-For more guidance on running your session (including participation policies), see:<br/>
-https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
-
 If you need help, you'll find us on #breakouts-day-help<br/>
 https://irc.w3.org/?channels=breakouts-day-help
 
