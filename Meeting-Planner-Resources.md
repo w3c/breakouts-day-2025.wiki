@@ -208,7 +208,7 @@ Alexandra Lacourba
 ## Reminder about Key Breakouts Day Session Actions
 **From**: Ian<br/>
 **Date**: 24 March 2025<br/>
-**Subject**: Important W3C Breakouts Day Actions<br/>
+**Subject**: Important W3C Breakouts Day Actions (for Chairs)<br/>
 **Bcc**: Session Chairs (Emails available via breakout repo tool)
 
 Dear W3C Breakouts Day Session Chairs,
