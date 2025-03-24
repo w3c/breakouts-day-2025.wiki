@@ -233,17 +233,11 @@ During your session, please:
 
 * Find scribe(s). 
 * Remind people of policies: code of conduct, antitrust guidance, and recording (if applicable).
+* Endeavor to keep the session to 50 minutes.
 * Before you adjourn, tell people where the conversation will continue.
 
 For more guidance on running your session (including participation policies), see:<br/>
 https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
-
-During your breakout session, please:
-
-* Find scribe(s). 
-* Remind people of policies: code of conduct, antitrust guidance, recording (if applicable).
-* Endeavor to keep the session to 50 minutes.
-* Before you adjourn, tell people where the conversation will continue.
 
 As a reminder, if you plan to record the session, it is a goal that only presentations be recorded, not discussion. Please see our recording policy for more information:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions
