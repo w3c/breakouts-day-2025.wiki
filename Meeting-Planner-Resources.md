@@ -213,17 +213,19 @@ Alexandra Lacourba
 
 Dear W3C Breakouts Day Session Chairs,
 
-Zoom and other information about your session tomorrow is available in the W3C Breakouts Day 2025 calendar:<br/>
-  https://www.w3.org/calendar/breakouts-day-2025/
-
 Thank you again for organization a session. We ask that you be sure to
 organize the agenda so that it is of interest to the broader TPAC
 community.
 
+Zoom and other information about your session on 26 March is available in the W3C Breakouts Day 2025 calendar:<br/>
+  https://www.w3.org/calendar/breakouts-day-2025/
+
 Before your session:
 
 * Please add to your GitHub session description any links you have to an agenda and/or slides. For instructions on how to edit a session description, see:<br/>
-  https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#how-to-update-a-session-description
+  https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#how-to-update-a-session-description<br/>
+  Session descriptions are at:<br/>
+  https://github.com/w3c/breakouts-day-2025/issues
 * The meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running in the IRC channel named in your session description before your session starts. You will find there a default agenda (created with agenda+) that you can adjust as needed. For more on Zakim, see:<br/>
 https://www.w3.org/2001/12/zakim-irc-bot.html
 
