@@ -205,7 +205,7 @@ Please do not share zoom links on social media (to avoid unwanted disruptions).
 With kind regards,<br/>
 Alexandra Lacourba
 
-## Reminder about Key W3C Breakouts Day Session Actions
+## Reminder about Key Breakouts Day Session Actions
 **From**: Ian<br/>
 **Date**: 25 March 2025<br/>
 **Subject**: Important W3C Breakouts Day Actions<br/>
