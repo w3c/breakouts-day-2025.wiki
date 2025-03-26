@@ -21,7 +21,8 @@
 * 26 March: W3C Breakouts Day
   * Any last-minute changes
   * Join and watch #breakouts-day-help
-  * Set up IRC bots
+  * Set up IRC bots and start Zooms (assigning co-host roles to others on staff)
+  * After the meeting: Save minutes and dismiss bots.
 * 2 April
   * [Post-event thank you and request for minutes](#post-event-thank-you-and-request-for-minutes)
 
