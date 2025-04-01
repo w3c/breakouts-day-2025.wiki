@@ -268,7 +268,7 @@ We would like to make it easy for the people who participated in your breakout a
 
 * If you used IRC for minutes, we have added a link to them from your session description. If not, please update your session description on GitHub with links to minutes.
 
-* Please update the "Meeting Materials" section of your session description on GitHub with links to any slides or other materials. Alternatively, you can send them to us and we will update your session. For instructions on how to edit a session description, see:<br/>
+* Please update the "Meeting materials" section of your session description on GitHub with links to any slides or other materials. Alternatively, you can send them to us and we will update your session. For instructions on how to edit a session description, see:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#how-to-update-a-session-description
 
 * Please make sure your meeting materials are publicly available. Where possible, we will copy meeting materials to w3.org for posterity.
