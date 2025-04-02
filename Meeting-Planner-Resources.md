@@ -264,7 +264,7 @@ Thank you for running a session [1] at Breakouts Day 2025.
 
 We would like to make it easy for the people who participated in your breakout and the broader W3C community to learn more. To that end:
 
-* Please check the quality of the minutes and make any critical corrections.
+* Please check the quality of the minutes and make any critical corrections (or send them to us to put on w3.org).
 
 * If you used IRC for minutes, we have added a link to them from your session description. If not, please update your session description on GitHub with links to minutes.
 
